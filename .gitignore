@@ -25,3 +25,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# SQLite databases (m3mmory.db, d3v.db) — runtime data, not source
+*.db
